@@ -3,7 +3,7 @@
 2. Sundesh Mahesh Chawla
 ***
 # Current Status
-####### Stage 1 **Active**
+### Stage 1 **Active**
 
 ***
 
